@@ -14,7 +14,10 @@ one stamp per day done, is the entry.
 
 Day 1 is done: a 30-second audio-postcard song, "The Dry Corner",
 for Pocket Weather Songs, kept by its lead at 88 of 100 after the
-spoken line was turned into sung words. `record.txt` holds the
+spoken line was turned into sung words. Day 2 is done too: four
+calm landlord email scripts and a five-item move-out photo
+checklist for DepositGuard Notes, kept at 86 of 100 after script 1
+was generalised to take any [RED FLAG] field. `record.txt` holds the
 record exactly as issued after the last day done and is refreshed
 word for word after each further day.
 
