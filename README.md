@@ -17,9 +17,15 @@ for Pocket Weather Songs, kept by its lead at 88 of 100 after the
 spoken line was turned into sung words. Day 2 is done too: four
 calm landlord email scripts and a five-item move-out photo
 checklist for DepositGuard Notes, kept at 86 of 100 after script 1
-was generalised to take any [RED FLAG] field. `record.txt` holds the
-record exactly as issued after the last day done and is refreshed
-word for word after each further day.
+was generalised to take any [RED FLAG] field, kept every line, and
+put on sale. Day 3 finishes the run: a worked invoice example for
+Invoice Rows (Harbor Roast inv 2210: goods 189.00, 10% discount
+-18.90, VAT 17.01 after discount and before credit, credit note
+CN-7 -12.00, delivery 8.00, grand total 183.11), kept at 85 of
+100 after a Goods subtotal row reading 189.00 was added to the
+rows themselves. All three days are stamped: RAISIN, NEEDLE and
+EMBER. `record.txt` holds the record exactly as issued after the
+last day done.
 
 `main.py` reads `record.txt` beside it, trims outer white space,
 checks the text is 1 to 1000 characters with a day stamp, no link,

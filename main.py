@@ -22,8 +22,12 @@ def main() -> int:
     if any(ord(ch) < 32 and ch not in "\n\t" for ch in text):
         print("record holds control characters", file=sys.stderr)
         return 1
-    if "Day " not in text:
-        print("record carries no day stamp", file=sys.stderr)
+    for stamp in ("Day 1,", "Day 2,", "Day 3,"):
+        if stamp not in text:
+            print(f"record carries no {stamp} stamp", file=sys.stderr)
+            return 1
+    if "all three days done" not in text:
+        print("record is not the finished three-day record", file=sys.stderr)
         return 1
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
